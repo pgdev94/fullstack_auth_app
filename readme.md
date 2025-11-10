@@ -112,8 +112,4 @@ Notes
 - The backend expects a MongoDB connection string and `JWT_SECRET` in `.env`.
 - If you add new environment variables, restart the server.
 
-Contributing / Next steps
-- Add tests for API endpoints and React components.
-- Wire error middleware (uncomment in `server.js`) for production readiness.
-
 ```
